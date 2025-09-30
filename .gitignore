@@ -5,6 +5,7 @@ build/
 dist/
 wheels/
 *.egg-info
+0-DataIngestParsing/data-1/
 
 # Virtual environments
 .venv
