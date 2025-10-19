@@ -1,0 +1,5 @@
+{"event": "user_login", "user_id": 101, "timestamp": "2025-10-18T08:30:12Z"}
+{"event": "user_login", "user_id": 102, "timestamp": "2025-10-18T08:45:50Z"}
+{"event": "user_login", "user_id": 103, "timestamp": "2025-10-18T09:05:33Z"}
+{"event": "user_login", "user_id": 104, "timestamp": "2025-10-18T09:22:11Z", "page": "/home"}
+{"event": "user_login", "user_id": 105, "timestamp": "2025-10-18T09:45:32Z", "amount": 99.99}

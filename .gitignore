@@ -9,3 +9,6 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Mac Specific
+*.DS_Store
